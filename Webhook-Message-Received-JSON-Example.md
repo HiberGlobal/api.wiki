@@ -32,6 +32,7 @@
       }],
       "bodyParsedSuccessfully": true
     },
+    "modemExternalDeviceId": "AAFFDDCCFFRR",
     "tags": [{
       "id": "1",
       "label": {
