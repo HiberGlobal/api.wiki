@@ -3,6 +3,7 @@
   "modemMessageReceived": {
     "organization": "hiber",
     "modemNumber": "AAAA AAAA",
+    "modemExternalDeviceId": "AAFFDDCCFFRR",
     "message": {
       "modemNumber": "AAAA AAAA",
       "sentAt": {
@@ -32,7 +33,6 @@
       }],
       "bodyParsedSuccessfully": true
     },
-    "modemExternalDeviceId": "AAFFDDCCFFRR",
     "tags": [{
       "id": "1",
       "label": {
